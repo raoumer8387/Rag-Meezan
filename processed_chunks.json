@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Meezan Bank is Pakistan's first and largest Islamic bank. It offers Shariah-compliant banking services including savings accounts, current accounts, and financing solutions.",
+    "source_url": "https://www.meezanbank.com/about-us",
+    "title": "About Meezan Bank",
+    "chunk_id": "about_0",
+    "token_count": 25
+  },
+  {
+    "text": "Meezan Asaan Account is a digital savings account that offers easy banking with no minimum balance requirement. It provides online banking, mobile banking, and ATM access.",
+    "source_url": "https://www.meezanbank.com/digital-asaan-account",
+    "title": "Meezan Asaan Account",
+    "chunk_id": "asaan_0",
+    "token_count": 28
+  },
+  {
+    "text": "Islamic car financing by Meezan Bank follows Shariah principles. It offers competitive profit rates and flexible repayment terms for new and used vehicles.",
+    "source_url": "https://www.meezanbank.com/auto-financing",
+    "title": "Car Financing",
+    "chunk_id": "car_0",
+    "token_count": 24
+  },
+  {
+    "text": "To open an account with Meezan Bank, you need original CNIC, salary certificate, and recent photographs. The process is simple and can be completed online.",
+    "source_url": "https://www.meezanbank.com/account-opening",
+    "title": "Account Opening Requirements",
+    "chunk_id": "opening_0",
+    "token_count": 26
+  },
+  {
+    "text": "Meezan Bank savings accounts offer competitive profit rates based on Islamic banking principles. The profit is calculated on daily balance and paid monthly.",
+    "source_url": "https://www.meezanbank.com/savings-account",
+    "title": "Savings Account Profit",
+    "chunk_id": "savings_0",
+    "token_count": 24
+  }
+]
