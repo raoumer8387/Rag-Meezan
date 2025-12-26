@@ -7,7 +7,7 @@ This script runs the complete pipeline from scraping to serving the chatbot.
 import os
 import sys
 import argparse
-from scraper import MeezanBankScraper
+from simple_scraper import SimpleMeezanScraper
 from text_processor import TextProcessor
 from simple_vector_db import build_vector_database
 from rag_pipeline import RAGPipeline
@@ -17,7 +17,7 @@ from config import Config
 def run_scraping():
     """Run the web scraping process"""
     print("🔍 Starting web scraping...")
-    scraper = MeezanBankScraper()
+    scraper = SimpleMeezanScraper()
     data = scraper.scrape_all_pages()
     scraper.save_data()
     print(f"✅ Scraped {len(data)} pages successfully")

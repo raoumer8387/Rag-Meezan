@@ -1,5 +1,5 @@
 {
   "embedding_type": "simple",
   "dimension": 1000,
-  "num_chunks": 5
+  "num_chunks": 75
 }

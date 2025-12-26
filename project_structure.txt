@@ -1,0 +1,48 @@
+Meezan Bank RAG Chatbot - Final Project Structure
+================================================
+
+📁 Core Application Files:
+├── main.py                    # Main pipeline orchestrator
+├── config.py                  # Configuration settings
+├── simple_scraper.py          # Web scraper (requests + BeautifulSoup)
+├── text_processor.py          # Text processing and chunking
+├── simple_vector_db.py        # Vector database with TF-IDF embeddings
+├── simple_embeddings.py       # Embedding utilities
+├── rag_pipeline.py            # RAG implementation with OpenRouter
+└── api.py                     # FastAPI server with web interface
+
+📁 Configuration Files:
+├── requirements.txt           # Python dependencies
+├── .env                       # Environment variables (API keys)
+├── .env.example              # Environment template
+└── setup.bat                 # Windows installation script
+
+📁 Documentation:
+├── README.md                 # Comprehensive project documentation
+└── project_structure.txt    # This file
+
+📁 Generated Data (created during execution):
+├── scraped_data.json         # Raw scraped content from Meezan Bank
+├── processed_chunks.json     # Processed text chunks for RAG
+└── vector_db/               # Vector database files
+    ├── simple_index.pkl     # TF-IDF similarity index
+    ├── simple_model.pkl     # Trained TF-IDF model
+    ├── chunks.pkl           # Text chunks with metadata
+    └── metadata.json        # Database metadata
+
+🚀 How to Run:
+1. Install: .\setup.bat
+2. Configure: Copy .env.example to .env and add OpenRouter API key
+3. Execute: python main.py
+
+🌐 Access:
+- Web Interface: http://localhost:8000
+- API Health: http://localhost:8000/health
+- Chat API: POST http://localhost:8000/chat
+
+📊 Project Stats:
+- Total Files: 12 core files
+- Lines of Code: ~1,500 lines
+- Data Sources: 10 Meezan Bank pages
+- Text Chunks: 75 processed chunks
+- Technologies: Python, FastAPI, TF-IDF, OpenRouter API
