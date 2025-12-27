@@ -219,9 +219,9 @@ The system successfully bridges the gap between complex AI technologies and prac
 
 ---
 
-**Developed by**: [Your Name]  
-**Course**: [Course Name]  
-**Institution**: [University Name]  
-**Date**: December 2024
+**Developed by**: Rao M Umer 
+**Course**: KBS 
+**Institution**: Sir Iftikhar Sami  
+**Date**: December 2025
 
 **Technologies Used**: Python, FastAPI, OpenRouter API, TF-IDF, BeautifulSoup, HTML/CSS/JavaScript
